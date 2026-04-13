@@ -1,0 +1,6 @@
+- Tên cửa hàng bị null vì name của input có name="restaurantName" trong khi
+ở đối tượng RestaurantProfile thì chỉ có thuộc tính name (không phải restaurantName)
+- Với checkbox HTML, khi không tick thì trình duyệt không gửi field nào cả.
+Nếu chỉ viết <input type="checkbox" name="active">, thì khi tick sẽ gửi "on",
+còn khi không tick thì không gửi gì → Spring không map được sang kiểu boolean.
+Kết quả là giá trị luôn sai hoặc không khớp logic.
